@@ -25,3 +25,7 @@ firebase-b64.txt
 # OS Files
 .DS_Store
 Thumbs.db
+
+# Maven local binaries
+backend/.maven-bin/
+
